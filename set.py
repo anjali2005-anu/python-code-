@@ -25,6 +25,12 @@ print(prices)
 prices.pop()
 print(prices)
 
+#union of two values
 old_prices={12,23}
 new_prices={14,20}
 print(old_prices.union(new_prices))
+
+#intersection of two  values
+old_prices={12,23}
+new_prices={23,20}
+print(old_prices.intersection(new_prices))
