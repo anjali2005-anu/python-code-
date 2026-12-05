@@ -14,3 +14,10 @@ student["grade"]="A"
 student["age"]=22
 del student("grade")
 print('student grade')
+
+prices={"company":"laures","price":40}
+item_list=list(prices.items())
+print(item_list)
+#clear the dictionary
+prices.clear()
+
