@@ -14,3 +14,17 @@ prices={23,45,56,13}
 print(len(prices))
 print(max(prices))
 print(min(prices))
+
+prices={23,45,56,76}
+prices.remove(45)
+print(prices)
+prices.add(15)
+print(prices)
+prices.discard(76)
+print(prices)
+prices.pop()
+print(prices)
+
+old_prices={12,23}
+new_prices={14,20}
+print(old_prices.union(new_prices))
